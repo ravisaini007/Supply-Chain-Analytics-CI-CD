@@ -1,0 +1,33 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# PyCharm settings
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Generated data
+data/
+
+# SQLite database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Generated reports
+reports/
+
+# Environment variables and secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
