@@ -1,8 +1,16 @@
 
-from winotify import Notification, audio
+import sys
 
 
 def send_success_notification():
+
+    # Windows desktop notifications only
+    if sys.platform != "win32":
+        print("Windows notification skipped: non-Windows system")
+        return
+
+    from winotify import Notification, audio
+
     toast = Notification(
         app_id="Supply Chain Analytics",
         title="ETL Pipeline Successful",
@@ -15,6 +23,14 @@ def send_success_notification():
 
 
 def send_failure_notification(error_message):
+
+    # Windows desktop notifications only
+    if sys.platform != "win32":
+        print("Windows notification skipped: non-Windows system")
+        return
+
+    from winotify import Notification, audio
+
     toast = Notification(
         app_id="Supply Chain Analytics",
         title="ETL Pipeline Failed",
