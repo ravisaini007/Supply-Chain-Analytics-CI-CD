@@ -55,6 +55,9 @@ def test_pipeline_executes_all_stages(monkeypatch):
         main, "load_data", mock_load_data
     )
 
+    monkeypatch.setattr(
+        main, "check_etl_status", lambda: True
+    )
     # Execute pipeline
     main.run_pipeline()
 
